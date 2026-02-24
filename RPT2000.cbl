@@ -8,7 +8,7 @@
       *  ustomers to display the correct fees for using an electric uti 00071010
       *  ties  billing system                                           00072010
       ***************************************************************** 00080000
-     
+
        ENVIRONMENT DIVISION.
 
        INPUT-OUTPUT SECTION.
@@ -35,7 +35,7 @@
            05  CM-SALES-LAST-YTD       PIC S9(5)V9(2).
            05  FILLER                  PIC X(87).
 
-       FD  OUTPUT-RPT2000 
+       FD  OUTPUT-RPT2000
            RECORDING MODE IS F
            LABEL RECORDS ARE STANDARD
            RECORD CONTAINS 130 CHARACTERS
